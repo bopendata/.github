@@ -1,89 +1,66 @@
 # B-OPEN
 
-**Birmingham Open-Source Datasets (B-OPEN)** is an open-source, local and multi-domain geospatial data platform developed to organize, document, and share research-ready spatial datasets for the Birmingham metropolitan area, Alabama.
+**Birmingham Open-access Data Repository (B-OPEN)** is a local, multi-domain geospatial data platform developed to organize, document and share derived spatial datasets for the Birmingham metropolitan area, Alabama. B-OPEN is a research initiative at the School of Engineering, University of Alabama at Birmingham (UAB), developed by the research teams of Dr. Avinash Unnikrishnan and Dr. Moiz Usmani.
 
-B-OPEN addresses a common challenge in spatial research: while large amounts of public and open data are available from municipal, state, federal, and Earth observation sources, these datasets often require substantial processing, integration, and interpretation before they can be used in research. B-OPEN provides a shared platform for publishing the resulting derived datasets, spatial indicators, interactive maps, and supporting documentation so that they can be discovered, accessed, and reused by researchers across disciplines.
+B-OPEN addresses a common challenge in spatial research: although municipal, state, federal and Earth observation data are available, spatial products often require processing, integration and interpretation before they can be reused. B-OPEN brings together derived datasets, spatial indicators, interactive maps and supporting technical documentation within a common regional context.
 
 ## What B-OPEN Provides
 
-The platform brings together datasets from multiple domains within a common geographic context. Each project is developed using publicly available data and transparent, open-source geospatial workflows.
+- Derived spatial datasets and indicators for environmental, transportation, infrastructure and socioeconomic research
+- Earth observation-derived products
+- Interactive web maps and dashboards
+- Downloadable geospatial and tabular data products
+- Technical documentation describing sources, processing, interpretation and limitations
 
-Repositories may include:
-
-* **Research-ready spatial datasets** derived from publicly available sources
-* **Spatial indicators** for environmental, transportation, infrastructure, and socioeconomic applications
-* **Earth observation-derived products**
-* **Interactive web maps and dashboards**
-* **Metadata and documentation** describing data sources and processing methods
-* **Downloadable data products** for further research and analysis
-
-The goal is to make derived spatial information easier to discover, understand, reproduce, and reuse beyond the original project in which it was developed.
+The geographic footprint, temporal coverage, resolution and research suitability differ among the individual modules. Consult the corresponding documentation before quantitative use.
 
 ## Current Data Projects
 
-### Air Quality
+| Domain | Project, coverage and resources |
+| --- | --- |
+| Food accessibility | **Food Accessibility Dashboard** — Birmingham parcel-level distance-based food retailer access and multiscale geographic summaries. [Repository](https://github.com/bopendata/food-desert-birmingham-dashboard) · [Live dashboard](https://bopendata.github.io/food-desert-birmingham-dashboard/) |
+| Terrain and elevation | **DEM and Hillshade Dashboard** — Birmingham and Jefferson County terrain visualization and numerical elevation products where available. [Repository](https://github.com/bopendata/jefferson-county-dem-hillshade-dashboard) · [Live dashboard](https://bopendata.github.io/jefferson-county-dem-hillshade-dashboard/) |
+| Transportation safety | **At-Grade Highway–Rail Crossing Safety Dashboard** — 293 published crossing locations and historical/recent incident summaries for Jefferson County. [Repository](https://github.com/bopendata/at-grade-incidents-jefferson-county) · [Live dashboard](https://bopendata.github.io/at-grade-incidents-jefferson-county/) |
+| Surface temperature and urban heat | **LST and UHI Dashboard** — monthly daytime LST and currently published regional LST anomalies for Jefferson and Shelby Counties (2025). [Repository](https://github.com/bopendata/birmingham-lst-uhi-dashboard) · [Live dashboard](https://bopendata.github.io/birmingham-lst-uhi-dashboard/) |
+| Air quality | **PM2.5 Dashboard** — estimated annual mean PM2.5 rasters for the Jefferson/Shelby County study area (2021–2025). [Repository](https://github.com/bopendata/birmingham-PM2.5-dashboard) · [Live dashboard](https://bopendata.github.io/birmingham-PM2.5-dashboard/) |
 
-**Birmingham PM2.5 Dashboard**
-
-Annual average PM2.5 raster datasets for the Birmingham area for 2021–2025.
-
-[Repository](https://github.com/bopendata/birmingham-PM2.5-dashboard) · [Live Dashboard](https://bopendata.github.io/birmingham-PM2.5-dashboard/)
-
-### Land Surface Temperature & Urban Heat
-
-**Birmingham LST and UHI Dashboard**
-
-Monthly Land Surface Temperature (LST) and Urban Heat Island (UHI) raster datasets derived from MODIS observations.
-
-[Repository](https://github.com/bopendata/birmingham-lst-uhi-dashboard) · [Live Dashboard](https://bopendata.github.io/birmingham-lst-uhi-dashboard/)
-
-### Food Accessibility
-
-**Food Desert Birmingham Dashboard**
-
-Spatial datasets and processed accessibility measures describing access to healthy food across Birmingham and Jefferson County.
-
-[Repository](https://github.com/bopendata/food-desert-birmingham-dashboard) · [Live Dashboard](https://bopendata.github.io/food-desert-birmingham-dashboard/)
-
-### Transportation Safety
-
-**At-Grade Highway–Rail Crossing Safety Dashboard — Jefferson County**
-
-Spatial data describing at-grade highway–rail crossings and associated incident information in Jefferson County, Alabama.
-
-[Repository](https://github.com/bopendata/at-grade-incidents-jefferson-county) · [Live Dashboard](https://bopendata.github.io/at-grade-incidents-jefferson-county/)
-
-### Terrain & Elevation
-
-**Jefferson County DEM and Hillshade Dashboard**
-
-Digital elevation, hillshade, roadway, and administrative boundary datasets for Jefferson County at multiple spatial resolutions.
-
-[Repository](https://github.com/bopendata/jefferson-county-dem-hillshade-dashboard) · [Live Dashboard](https://bopendata.github.io/jefferson-county-dem-hillshade-dashboard/)
-
+Refer to the manuscript data-availability statement for the scope and version associated with the publication.
 
 ## A Local and Multi-Domain Data Ecosystem
 
-B-OPEN is designed around the concept of a **local and multi-domain research data ecosystem**. Rather than replacing established global repositories or domain-specific data platforms, B-OPEN provides a local integration layer for derived spatial information.
+B-OPEN is intended as a local integration layer for derived spatial information rather than a replacement for global repositories or domain-specific data platforms. Birmingham serves as an initial testbed for connecting data relevant to environmental quality, public health, transportation, urban planning and infrastructure within a common geographic context.
 
-The Birmingham metropolitan area serves as the initial testbed for this approach. The platform brings together information relevant to environmental quality, public health, transportation, urban planning, infrastructure, and other research domains within a shared geographic context.
+## Open Access, Documentation and Reproducibility
 
-This structure allows researchers from different disciplines to access spatial indicators and derived datasets without having to independently repeat the same data discovery, preprocessing, and integration workflows.
+Repositories provide downloadable products, interactive dashboards, and technical documentation describing data sources, processing workflows, derived fields, quality assessment and research applications.
 
-## Open and Reproducible Workflows
+Consult each repository's README and technical documentation for indicator definitions, appropriate uses, file specifications, source attribution and version-specific methodological details.
 
-B-OPEN emphasizes transparency and reproducibility. Project repositories provide information about the underlying data sources, processing workflows, derived products, and limitations of the datasets.
+## Licensing and Reuse
 
-The platform is developed using open-source tools and publicly available data wherever possible, allowing the workflows and resulting datasets to be examined, reused, and adapted for other research applications.
+The repositories provide public access to B-OPEN resources. Follow applicable source-specific terms and attribution obligations, and consult each repository's reuse guidance and the project team before redistribution.
 
-## Future Development
+## Citation and Versioning
 
-B-OPEN is intended to evolve as an expanding research data ecosystem. Future datasets and contributions can extend the platform into additional environmental, health, transportation, socioeconomic, and infrastructure domains while maintaining a consistent approach to documentation, metadata, processing, and data distribution.
+When using B-OPEN, cite the relevant repository and exact data/software revision (commit or formal release, when established), original data providers, and the associated research manuscript.
 
-Although Birmingham serves as the initial geographic focus, the broader objective is to demonstrate a replicable approach for developing local, multi-domain research data ecosystems in other cities and regions.
+> Jha, S., Devkota, A., Seth, Y., Jabin, A., Unnikrishnan, A., & Usmani, M. (2026). *B-OPEN: Birmingham Open-access Data Repository*. Manuscript under review at AGU GeoHealth (publication status as listed in the repository citation; update when a final citation is available).
 
-## About
+The module repositories use the Version 1.0 label. Record the exact commit or release used and cite the corresponding archival identifier or DOI when applicable.
 
-B-OPEN was developed around the Birmingham metropolitan area, Alabama, as a prototype for improving the accessibility, reusability, and reproducibility of derived spatial research data.
+## Current Maintenance and Future Development
 
-For detailed information about a dataset, including its sources, methodology, processing workflow, and limitations, please visit the corresponding project repository.
+GitHub hosts the project repositories and interactive dashboard resources. B-OPEN is intended to evolve as a multi-domain local data ecosystem, with future datasets, versioned releases, contributions and replication in other regions as prospective developments.
+
+## Contact
+
+For questions regarding the dashboard, datasets, methodology or research project, please contact:
+
+**Dr. Avinash Unnikrishnan**  
+Fouad H. Fouad Endowed Professor and Chair  
+Department of Civil, Construction, and Environmental Engineering  
+The University of Alabama at Birmingham (UAB)
+
+- Website: [avinashu.com](https://avinashu.com/)
+- Email: [aunnikri@uab.edu](mailto:aunnikri@uab.edu)
+- Phone: 205-934-1930
