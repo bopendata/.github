@@ -1,6 +1,6 @@
 # B-OPEN
 
-**Birmingham Open-access Data Repository (B-OPEN)** is a local, multi-domain geospatial data platform developed to organize, document and share derived spatial datasets for the Birmingham metropolitan area, Alabama. B-OPEN is a research initiative at the School of Engineering, University of Alabama at Birmingham (UAB), developed by the research teams of Dr. Avinash Unnikrishnan and Dr. Moiz Usmani.
+**Birmingham Open-access Data Repository (B-OPEN)** is a local, multi-domain geospatial data platform developed to organize, document and share derived spatial datasets for the Birmingham area, Alabama. B-OPEN is a research initiative at the School of Engineering, University of Alabama at Birmingham (UAB), developed by the research teams of Dr. Avinash Unnikrishnan and Dr. Moiz Usmani.
 
 B-OPEN addresses a common challenge in spatial research: although municipal, state, federal and Earth observation data are available, spatial products often require processing, integration and interpretation before they can be reused. B-OPEN brings together derived datasets, spatial indicators, interactive maps and supporting technical documentation within a common regional context.
 
@@ -18,10 +18,10 @@ The geographic footprint, temporal coverage, resolution and research suitability
 
 | Domain | Project, coverage and resources |
 | --- | --- |
-| Food accessibility | **Food Accessibility Dashboard** — Birmingham parcel-level distance-based food retailer access and multiscale geographic summaries. [Repository](https://github.com/bopendata/food-desert-birmingham-dashboard) · [Live dashboard](https://bopendata.github.io/food-desert-birmingham-dashboard/) |
+| Food accessibility | **Food Accessibility Dashboard** — Birmingham parcel-level network distances to 98 selected food retailers for 67,409 residential origins and multiscale geographic summaries. [Repository](https://github.com/bopendata/food-desert-birmingham-dashboard) · [Live dashboard](https://bopendata.github.io/food-desert-birmingham-dashboard/) |
 | Terrain and elevation | **DEM and Hillshade Dashboard** — Birmingham and Jefferson County terrain visualization and numerical elevation products where available. [Repository](https://github.com/bopendata/jefferson-county-dem-hillshade-dashboard) · [Live dashboard](https://bopendata.github.io/jefferson-county-dem-hillshade-dashboard/) |
 | Transportation safety | **At-Grade Highway–Rail Crossing Safety Dashboard** — 293 published crossing locations and historical/recent incident summaries for Jefferson County. [Repository](https://github.com/bopendata/at-grade-incidents-jefferson-county) · [Live dashboard](https://bopendata.github.io/at-grade-incidents-jefferson-county/) |
-| Surface temperature and urban heat | **LST and UHI Dashboard** — monthly daytime LST and currently published regional LST anomalies for Jefferson and Shelby Counties (2025). [Repository](https://github.com/bopendata/birmingham-lst-uhi-dashboard) · [Live dashboard](https://bopendata.github.io/birmingham-lst-uhi-dashboard/) |
+| Surface temperature and urban heat | **LST and UHI Dashboard** — monthly daytime LST and rural-referenced surface UHI (urban-pixel LST minus the monthly observed rural reference mean) for Jefferson and Shelby Counties, January–December 2025. [Repository](https://github.com/bopendata/birmingham-lst-uhi-dashboard) · [Live dashboard](https://bopendata.github.io/birmingham-lst-uhi-dashboard/) |
 | Air quality | **PM2.5 Dashboard** — estimated annual mean PM2.5 rasters for the Jefferson/Shelby County study area (2021–2025). [Repository](https://github.com/bopendata/birmingham-PM2.5-dashboard) · [Live dashboard](https://bopendata.github.io/birmingham-PM2.5-dashboard/) |
 
 Refer to the manuscript data-availability statement for the scope and version associated with the publication.
